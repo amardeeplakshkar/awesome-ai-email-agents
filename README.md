@@ -1,12 +1,12 @@
 # 📬 Awesome AI Email Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-22-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents)
 
 A curated list of AI email agents - Fyxer, Superhuman, Shortwave, Sunflower, Lindy and more AI inbox assistants that triage email, draft replies in your voice, and give AI agents their own inbox.
 
 ## Why This List
 
-Email is where agents are landing first. AI inbox assistants now sort new mail, leave drafts waiting, and chase follow-ups, while newer agent tools get their own email address and act on messages like a teammate. This list keeps it simple: 20 AI email agent tools, covering inbox triage and drafting assistants, AI email clients, built-in AI in Gmail, Outlook and Apple Mail, agents with their own inbox, and open-source and shared inbox tools. Cold email outreach tools and plain email clients with no AI agent features do not fit this list. Each entry is one line: name, what it does, and link.
+Email is where agents are landing first. AI inbox assistants now sort new mail, leave drafts waiting, and chase follow-ups, while newer agent tools get their own email address and act on messages like a teammate. This list keeps it simple: 22 AI email agent tools, covering inbox triage and drafting assistants, AI email clients, built-in AI in Gmail, Outlook and Apple Mail, agents with their own inbox, and open-source and shared inbox tools. Cold email outreach tools and plain email clients with no AI agent features do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -53,6 +53,8 @@ Email is where agents are landing first. AI inbox assistants now sort new mail, 
 | [AgentMail](https://www.agentmail.to/) | Email infrastructure and API that gives AI agents their own inboxes to send and receive mail. |
 | [Email for Agents](https://emailforagents.ai/) | Gives an AI agent a real email inbox and address it can read and reply from, via API, MCP and CLI. |
 | [Tasklet](https://tasklet.ai/) | AI employees with their own email addresses that read messages and act on them for you. |
+| [OpenAI Dots](https://community.openai.com/t/email-for-dots-you-ve-got-dotmail/1427782) | Always-on ChatGPT agent with its own Dotmail email address - email it a task, forward a thread or CC it and it replies from its own inbox. |
+| [Gemini Agent Minis](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) | Google Workspace coworker agents in preview - team minis get their own Workspace account and inbox, personal minis work under your identity. |
 
 ## Open-Source and Shared Inboxes
 
