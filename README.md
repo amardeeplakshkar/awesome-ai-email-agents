@@ -1,2 +1,72 @@
-# awesome-ai-email-agents
+# 📬 Awesome AI Email Agents
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents)
+
 A curated list of AI email agents - Fyxer, Superhuman, Shortwave, Sunflower, Lindy and more AI inbox assistants that triage email, draft replies in your voice, and give AI agents their own inbox.
+
+## Why This List
+
+Email is where agents are landing first. AI inbox assistants now sort new mail, leave drafts waiting, and chase follow-ups, while newer agent tools get their own email address and act on messages like a teammate. This list keeps it simple: 20 AI email agent tools, covering inbox triage and drafting assistants, AI email clients, built-in AI in Gmail, Outlook and Apple Mail, agents with their own inbox, and open-source and shared inbox tools. Cold email outreach tools and plain email clients with no AI agent features do not fit this list. Each entry is one line: name, what it does, and link.
+
+## Contents
+
+- Inbox Triage and Drafting Assistants
+- AI Email Clients
+- Built-In Inbox AI
+- Agents With Their Own Inbox
+- Open-Source and Shared Inboxes
+- Contributing
+- License
+
+## Inbox Triage and Drafting Assistants
+
+| Tool | What it does |
+| --- | --- |
+| [Fyxer](https://www.fyxer.com/ai-email-assistant) | AI email assistant that triages your Gmail or Outlook inbox into categories and drafts replies in your voice. |
+| [Superhuman Email Assistant](https://superhuman.com/agents/email-assistant) | Email agent for Gmail and Outlook that organises your inbox, drafts replies and schedules meetings from email. |
+| [Jace](https://jace.ai/) | AI email assistant for Gmail and Outlook that sorts your inbox and drafts replies in your voice. |
+| [SaneBox](https://www.sanebox.com/) | Inbox triage tool that filters mail into folders for any email account, with AI-drafted replies. |
+| [Lindy](https://www.lindy.ai/ai-email-writer) | AI assistant that triages email, drafts replies in your voice and schedules meetings from your inbox. |
+
+## AI Email Clients
+
+| Tool | What it does |
+| --- | --- |
+| [Shortwave](https://www.shortwave.com/) | AI email client that auto-labels and triages mail, drafts replies and automates inbox workflows. |
+| [Sunflower](https://sunflower.me/) | Calm AI email app with Sunny, an assistant that triages, summarises and drafts replies. |
+| [Spark Mail](https://sparkmailapp.com/features/spark-ai) | Email client with Spark +AI to summarise threads, draft replies and prioritise important mail. |
+| [Canary Mail](https://canarymail.io/features/ai) | Privacy-focused email client with AI that drafts, summarises and sorts mail without training on your data. |
+
+## Built-In Inbox AI
+
+| Tool | What it does |
+| --- | --- |
+| [Gemini in Gmail](https://workspace.google.com/products/gmail/ai/) | Google AI built into Gmail with AI Inbox triage, thread summaries and drafted replies. |
+| [Copilot in Outlook](https://support.microsoft.com/en-us/outlook/copilot-outlook/chat-with-copilot-in-outlook) | Microsoft Copilot in Outlook that summarises threads, drafts replies and finds actions across inbox and calendar. |
+| [Claude for Outlook](https://claude.com/docs/office-agents/outlook) | Anthropic Outlook add-in that triages, summarises and drafts replies, and never sends email itself. |
+| [Apple Intelligence in Mail](https://www.apple.com/apple-intelligence/) | Apple Mail AI with priority messages, summaries and Writing Tools for drafting and proofreading. |
+
+## Agents With Their Own Inbox
+
+| Tool | What it does |
+| --- | --- |
+| [AgentMail](https://www.agentmail.to/) | Email infrastructure and API that gives AI agents their own inboxes to send and receive mail. |
+| [Email for Agents](https://emailforagents.ai/) | Gives an AI agent a real email inbox and address it can read and reply from, via API, MCP and CLI. |
+| [Tasklet](https://tasklet.ai/) | AI employees with their own email addresses that read messages and act on them for you. |
+
+## Open-Source and Shared Inboxes
+
+| Tool | What it does |
+| --- | --- |
+| [Inbox Zero](https://github.com/elie222/inbox-zero) | Open-source AI email assistant with AI rules for triage and auto-drafting that you can self-host. |
+| [Rowboat](https://github.com/rowboatlabs/rowboat) | Open-source assistant that indexes your email and calendar, then sorts mail and prepares drafts and follow-ups. |
+| [Missive](https://missiveapp.com/ai-assistant) | Shared team inbox with an AI assistant for drafting, summarising and rules-based email handling. |
+| [Front](https://front.com/email-management) | Shared inbox platform with AI triage, drafting and automation for customer email. |
+
+## Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first: one clean line per entry, a real link that loads, and only AI email agents and inbox assistants.
+
+## License
+
+[CC0-1.0](LICENSE) - free to use, copy and share.
