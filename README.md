@@ -6,7 +6,7 @@ A curated list of AI email agents - Fyxer, Superhuman, Shortwave, Sunflower, Lin
 
 ## Why This List
 
-Email is where agents are landing first. AI inbox assistants now sort new mail, leave drafts waiting for approval and chase follow-ups, while newer agent tools get their own email address and act on messages like a teammate. This list keeps it simple: 27 AI email agent tools, covering inbox triage and drafting assistants, AI email clients, built-in AI in Gmail, Outlook and Apple Mail, agents with their own inbox, and open-source and shared inbox tools. Cold email outreach tools and plain email clients with no AI agent features do not fit this list. Each entry is one line: name, what it does, and link.
+Email is where agents are landing first. AI inbox assistants now sort new mail, leave drafts waiting, and chase follow-ups, while newer agent tools get their own email address and act on messages like a teammate. This list keeps it simple: 27 AI email agent tools, covering inbox triage and drafting assistants, AI email clients, built-in AI in Gmail, Outlook and Apple Mail, agents with their own inbox, and open-source and shared inbox tools. Cold email outreach tools and plain email clients with no AI agent features do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -23,7 +23,7 @@ Email is where agents are landing first. AI inbox assistants now sort new mail, 
 | Tool | What it does |
 | --- | --- |
 | [Fyxer](https://www.fyxer.com/ai-email-assistant) | AI email assistant that triages your Gmail or Outlook inbox into categories and drafts replies in your voice. |
-| [Superhuman Email Assistant](https://superhuman.com/agents/email-assistant) | Email agent for Gmail and Outlook that organises your inbox, drafts replies and schedules meetings for you. |
+| [Superhuman Email Assistant](https://superhuman.com/agents/email-assistant) | Email agent for Gmail and Outlook that organises your inbox, drafts replies and schedules meetings from email. |
 | [Jace](https://jace.ai/) | AI email assistant for Gmail and Outlook that sorts your inbox and drafts replies in your voice. |
 | [SaneBox](https://www.sanebox.com/) | Inbox triage tool that filters mail into folders for any email account, with AI-drafted replies. |
 | [Lindy](https://www.lindy.ai/ai-email-writer) | AI assistant that triages email, drafts replies in your voice and schedules meetings from your inbox. |
@@ -58,7 +58,7 @@ Email is where agents are landing first. AI inbox assistants now sort new mail, 
 | [AgentMail](https://www.agentmail.to/) | Email infrastructure and API that gives AI agents their own inboxes to send and receive mail. |
 | [Email for Agents](https://emailforagents.ai/) | Gives an AI agent a real email inbox and address it can read and reply from, via API, MCP and CLI. |
 | [Tasklet](https://tasklet.ai/) | AI employees with their own email addresses that read messages and act on them for you. |
-| [OpenAI Dots](https://community.openai.com/t/email-for-dots-youve-got-dotmail/1427782) | Always-on ChatGPT agent with its own Dotmail email address - email it a task, forward a thread or CC it and it replies from its inbox. |
+| [OpenAI Dots](https://community.openai.com/t/email-for-dots-you-ve-got-dotmail/1427782) | Always-on ChatGPT agent with its own Dotmail email address - email it a task, forward a thread or CC it and it replies from its inbox. |
 | [Gemini Agent Minis](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) | Google Workspace coworker agents in preview - team minis get their own Workspace account and inbox, personal minis work under your identity. |
 
 ## Open-Source and Shared Inboxes
