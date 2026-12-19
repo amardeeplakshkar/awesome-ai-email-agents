@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents)
 
-A curated list of AI email agents - Fyxer, Superhuman, Shortwave, Sunflower, Lindy and more AI inbox assistants that triage email, draft replies in your voice, and give AI agents their own inbox.
+A curated list of 27 AI email agents - Fyxer, Superhuman, Shortwave, Sunflower, Lindy and more AI inbox assistants that triage email, draft replies in your voice, and give AI agents their own inbox. Every entry is verified before listing.
 
 ## Why This List
 
@@ -10,13 +10,14 @@ Email is where agents are landing first. AI inbox assistants now sort new mail, 
 
 ## Contents
 
-- Inbox Triage and Drafting Assistants
-- AI Email Clients
-- Built-In Inbox AI
-- Agents With Their Own Inbox
-- Open-Source and Shared Inboxes
-- Contributing
-- License
+- [Inbox Triage and Drafting Assistants (6)](#inbox-triage-and-drafting-assistants)
+- [AI Email Clients (7)](#ai-email-clients)
+- [Built-In Inbox AI (5)](#built-in-inbox-ai)
+- [Agents With Their Own Inbox (5)](#agents-with-their-own-inbox)
+- [Open-Source and Shared Inboxes (4)](#open-source-and-shared-inboxes)
+- [Related Lists](#related-lists)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Inbox Triage and Drafting Assistants
 
@@ -69,6 +70,19 @@ Email is where agents are landing first. AI inbox assistants now sort new mail, 
 | [Rowboat](https://github.com/rowboatlabs/rowboat) | Open-source assistant that indexes your email and calendar, then sorts mail and prepares drafts and follow-ups. |
 | [Missive](https://missiveapp.com/ai-assistant) | Shared team inbox with an AI assistant for drafting, summarising and rules-based email handling. |
 | [Front](https://front.com/email-management) | Shared inbox platform with AI triage, drafting and automation for customer email. |
+
+## Related Lists
+
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents and automation agents
+- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - persistent, always-on agents that keep working for hours or days
+- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - desktop AI coworkers that run on your own machine
+- [Awesome AI Agent Chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - AI agents inside Discord, Telegram, Slack and WhatsApp
+- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - agent skills for Claude Code, Codex and Cursor
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools that are not chatbots
+- [Awesome Agent Search Tools](https://github.com/amardeeplakshkar/awesome-agent-search-tools) - search APIs that give AI agents live web results
+- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - control coding agents from your phone
+- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - free online tools with no account
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools
 
 ## Contributing
 
