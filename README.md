@@ -1,19 +1,19 @@
 # 📬 Awesome AI Email Agents
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-28-blue.svg)](https://github.com/amardeeplakshkar/awesome-ai-email-agents)
 
-A curated list of 27 AI email agents - Fyxer, Superhuman, Shortwave, Sunflower, Lindy and more AI inbox assistants that triage email, draft replies in your voice, and give AI agents their own inbox. Every entry is verified before listing.
+A curated list of 28 AI email agents - Fyxer, Superhuman, Shortwave, Sunflower, Lindy and more AI inbox assistants that triage email, draft replies in your voice, and give AI agents their own inbox. Every entry is verified before listing.
 
 ## Why This List
 
-Email is where agents are landing first. AI inbox assistants now sort new mail, leave drafts waiting, and chase follow-ups, while newer agent tools get their own email address and act on messages like a teammate. This list keeps it simple: 27 AI email agent tools, covering inbox triage and drafting assistants, AI email clients, built-in AI in Gmail, Outlook and Apple Mail, agents with their own inbox, and open-source and shared inbox tools. Cold email outreach tools and plain email clients with no AI agent features do not fit this list. Each entry is one line: name, what it does, and link.
+Email is where agents are landing first. AI inbox assistants now sort new mail, leave drafts waiting, and chase follow-ups, while newer agent tools get their own email address and act on messages like a teammate. This list keeps it simple: 28 AI email agent tools, covering inbox triage and drafting assistants, AI email clients, built-in AI in Gmail, Outlook and Apple Mail, agents with their own inbox, and open-source and shared inbox tools. Cold email outreach tools and plain email clients with no AI agent features do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Inbox Triage and Drafting Assistants (6)](#inbox-triage-and-drafting-assistants)
 - [AI Email Clients (7)](#ai-email-clients)
 - [Built-In Inbox AI (5)](#built-in-inbox-ai)
-- [Agents With Their Own Inbox (5)](#agents-with-their-own-inbox)
+- [Agents With Their Own Inbox (6)](#agents-with-their-own-inbox)
 - [Open-Source and Shared Inboxes (4)](#open-source-and-shared-inboxes)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -61,6 +61,7 @@ Email is where agents are landing first. AI inbox assistants now sort new mail, 
 | [Tasklet](https://tasklet.ai/) | AI employees with their own email addresses that read messages and act on them for you. |
 | [OpenAI Dots](https://community.openai.com/t/email-for-dots-you-ve-got-dotmail/1427782) | Always-on ChatGPT agent with its own Dotmail email address - email it a task, forward a thread or CC it and it replies from its own inbox. |
 | [Gemini Agent Minis](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) | Google Workspace coworker agents in preview - team minis get their own Workspace account and inbox, personal minis work under your identity. |
+| [postmote](https://postmote.com/) | Email inboxes an AI agent creates for itself to read verification codes and magic links and finish signups without touching your inbox. |
 
 ## Open-Source and Shared Inboxes
 
