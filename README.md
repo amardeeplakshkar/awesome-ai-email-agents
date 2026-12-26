@@ -28,7 +28,7 @@ Email is where agents are landing first. AI inbox assistants now sort new mail, 
 | [Jace](https://jace.ai/) | AI email assistant for Gmail and Outlook that sorts your inbox and drafts replies in your voice. |
 | [SaneBox](https://www.sanebox.com/) | Inbox triage tool that filters mail into folders for any email account, with AI-drafted replies. |
 | [Lindy](https://www.lindy.ai/ai-email-writer) | AI assistant that triages email, drafts replies in your voice and schedules meetings from your inbox. |
-| [Weaver](https://weaver.app/) | AI email and calendar assistant for Gmail and Outlook that groups related mail, tracks what needs attention and drafts replies for your approval. 
+| [Weaver](https://weaver.app/) | AI email and calendar assistant for Gmail and Outlook that groups related mail, tracks what needs attention and drafts replies for your approval. |
 | [Dume](https://www.dume.ai/) | AI assistant that triages your inbox, drafts replies from real thread history and sends a morning briefing, free forever with no card. |
 
 ## AI Email Clients
